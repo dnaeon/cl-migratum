@@ -26,8 +26,5 @@
 (in-package :cl-user)
 (uiop:define-package :cl-migratum
   (:nicknames :migratum)
-  (:use :cl))
-(in-package :cl-migratum)
-
-(cl-reexport:reexport-from :cl-migratum.core)
-(cl-reexport:reexport-from :cl-migratum.util)
+  (:use :cl)
+  (:use-reexport :cl-migratum.core :cl-migratum.util))
